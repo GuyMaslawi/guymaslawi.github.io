@@ -1,0 +1,5 @@
+# Every search engine and AI tool may read everything here.
+User-agent: *
+Allow: /
+
+Sitemap: https://guymaslawi.github.io/sal-hacham/sitemap.xml
